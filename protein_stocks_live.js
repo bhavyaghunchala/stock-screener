@@ -1,10 +1,10 @@
 window.LIVE_STOCK_PRICES = {
-    "updatedAt": "2026-12-18 15:45:33 +05:30",
+    "updatedAt": "2026-12-18 16:41:03 +05:30",
     "prices": {
         "PARAGMILK": {
-            "cmp": "₹392",
-            "mcap": "₹5,283 Cr",
-            "pe": "40.3",
+            "cmp": "₹393",
+            "mcap": "₹5,289 Cr",
+            "pe": "40.4",
             "highLow": "₹398 / ₹178"
         },
         "ZYDUSWELL": {
@@ -39,7 +39,7 @@ window.LIVE_STOCK_PRICES = {
         },
         "GAEL": {
             "cmp": "₹136",
-            "mcap": "₹6,227 Cr",
+            "mcap": "₹6,226 Cr",
             "pe": "12.1",
             "highLow": "₹185 / ₹116"
         },
@@ -50,10 +50,10 @@ window.LIVE_STOCK_PRICES = {
             "highLow": "—"
         },
         "VIDHIING": {
-            "cmp": "N/A",
-            "mcap": "—",
-            "pe": "—",
-            "highLow": "—"
+            "cmp": "₹274",
+            "mcap": "₹1,367 Cr",
+            "pe": "22.6",
+            "highLow": "₹365 / ₹257"
         }
     }
 };

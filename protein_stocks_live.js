@@ -1,11 +1,11 @@
 window.LIVE_STOCK_PRICES = {
-    "updatedAt": "2026-12-21 16:05:04 +05:30",
+    "updatedAt": "2026-12-21 17:00:02 +05:30",
     "prices": {
         "PARAGMILK": {
             "cmp": "₹379",
             "mcap": "₹5,102 Cr",
-            "pe": "39.0",
-            "highLow": "₹403 / ₹178"
+            "pe": "38.9",
+            "highLow": "₹404 / ₹178"
         },
         "ZYDUSWELL": {
             "cmp": "₹457",
@@ -22,7 +22,7 @@ window.LIVE_STOCK_PRICES = {
         "HERITGFOOD": {
             "cmp": "₹349",
             "mcap": "₹3,238 Cr",
-            "pe": "28.4",
+            "pe": "28.5",
             "highLow": "₹485 / ₹292"
         },
         "DODLA": {
@@ -40,7 +40,7 @@ window.LIVE_STOCK_PRICES = {
         "GAEL": {
             "cmp": "₹137",
             "mcap": "₹6,304 Cr",
-            "pe": "12.2",
+            "pe": "12.3",
             "highLow": "₹185 / ₹120"
         },
         "SHK": {

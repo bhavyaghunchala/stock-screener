@@ -1,47 +1,47 @@
 window.LIVE_STOCK_PRICES = {
-    "updatedAt": "2026-12-18 16:41:03 +05:30",
+    "updatedAt": "2026-12-21 10:25:02 +05:30",
     "prices": {
         "PARAGMILK": {
-            "cmp": "₹393",
-            "mcap": "₹5,289 Cr",
-            "pe": "40.4",
-            "highLow": "₹398 / ₹178"
+            "cmp": "₹395",
+            "mcap": "₹5,318 Cr",
+            "pe": "40.6",
+            "highLow": "₹403 / ₹178"
         },
         "ZYDUSWELL": {
-            "cmp": "₹431",
-            "mcap": "₹13,727 Cr",
-            "pe": "54.6",
+            "cmp": "₹430",
+            "mcap": "₹13,681 Cr",
+            "pe": "54.4",
             "highLow": "₹612 / ₹358"
         },
         "HATSUN": {
-            "cmp": "₹1,035",
-            "mcap": "₹23,059 Cr",
-            "pe": "66.2",
+            "cmp": "₹1,013",
+            "mcap": "₹22,569 Cr",
+            "pe": "64.8",
             "highLow": "₹1,350 / ₹731"
         },
         "HERITGFOOD": {
-            "cmp": "₹353",
-            "mcap": "₹3,277 Cr",
-            "pe": "28.8",
+            "cmp": "₹349",
+            "mcap": "₹3,240 Cr",
+            "pe": "28.5",
             "highLow": "₹485 / ₹292"
         },
         "DODLA": {
-            "cmp": "₹1,023",
-            "mcap": "₹6,170 Cr",
-            "pe": "28.3",
+            "cmp": "₹1,010",
+            "mcap": "₹6,096 Cr",
+            "pe": "27.9",
             "highLow": "₹1,270 / ₹924"
         },
         "FINEORG": {
-            "cmp": "₹6,406",
-            "mcap": "₹19,640 Cr",
-            "pe": "40.8",
+            "cmp": "₹6,457",
+            "mcap": "₹19,796 Cr",
+            "pe": "41.1",
             "highLow": "₹6,727 / ₹3,856"
         },
         "GAEL": {
-            "cmp": "₹136",
-            "mcap": "₹6,226 Cr",
-            "pe": "12.1",
-            "highLow": "₹185 / ₹116"
+            "cmp": "₹135",
+            "mcap": "₹6,181 Cr",
+            "pe": "12.0",
+            "highLow": "₹185 / ₹120"
         },
         "SHK": {
             "cmp": "N/A",
@@ -50,10 +50,10 @@ window.LIVE_STOCK_PRICES = {
             "highLow": "—"
         },
         "VIDHIING": {
-            "cmp": "₹274",
-            "mcap": "₹1,367 Cr",
-            "pe": "22.6",
-            "highLow": "₹365 / ₹257"
+            "cmp": "N/A",
+            "mcap": "—",
+            "pe": "—",
+            "highLow": "—"
         }
     }
 };

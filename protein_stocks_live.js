@@ -1,27 +1,27 @@
 window.LIVE_STOCK_PRICES = {
-    "updatedAt": "2026-12-24 12:25:09 +05:30",
+    "updatedAt": "2026-12-24 13:30:19 +05:30",
     "prices": {
         "PARAGMILK": {
-            "cmp": "₹360",
-            "mcap": "₹4,849 Cr",
-            "pe": "37.0",
+            "cmp": "₹362",
+            "mcap": "₹4,869 Cr",
+            "pe": "37.1",
             "highLow": "₹404 / ₹178"
         },
         "ZYDUSWELL": {
-            "cmp": "₹441",
-            "mcap": "₹14,028 Cr",
-            "pe": "55.8",
+            "cmp": "₹435",
+            "mcap": "₹13,837 Cr",
+            "pe": "55.0",
             "highLow": "₹612 / ₹358"
         },
         "HATSUN": {
-            "cmp": "₹1,024",
-            "mcap": "₹22,808 Cr",
-            "pe": "65.5",
+            "cmp": "₹1,020",
+            "mcap": "₹22,719 Cr",
+            "pe": "65.2",
             "highLow": "₹1,350 / ₹731"
         },
         "HERITGFOOD": {
-            "cmp": "₹350",
-            "mcap": "₹3,247 Cr",
+            "cmp": "₹349",
+            "mcap": "₹3,243 Cr",
             "pe": "28.5",
             "highLow": "₹485 / ₹292"
         },
@@ -32,14 +32,14 @@ window.LIVE_STOCK_PRICES = {
             "highLow": "₹1,270 / ₹924"
         },
         "FINEORG": {
-            "cmp": "₹6,820",
-            "mcap": "₹20,910 Cr",
-            "pe": "43.4",
+            "cmp": "₹6,748",
+            "mcap": "₹20,690 Cr",
+            "pe": "43.0",
             "highLow": "₹6,841 / ₹3,856"
         },
         "GAEL": {
             "cmp": "₹140",
-            "mcap": "₹6,435 Cr",
+            "mcap": "₹6,424 Cr",
             "pe": "12.5",
             "highLow": "₹185 / ₹122"
         },

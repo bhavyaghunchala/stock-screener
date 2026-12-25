@@ -1,5 +1,5 @@
 window.LIVE_STOCK_PRICES = {
-    "updatedAt": "2026-12-25 13:34:35 +05:30",
+    "updatedAt": "2026-12-25 14:29:28 +05:30",
     "prices": {
         "PARAGMILK": {
             "cmp": "₹355",
